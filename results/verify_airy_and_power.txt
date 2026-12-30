@@ -1,0 +1,39 @@
+=== 1. Exact 30-digit Airy ratios (p = 2, alpha = 1) ===
+Dirichlet |a_2|/|a_1|  = 1.74840104686512817015040234994
+Neumann   |a'_2|/|a'_1| = 3.18828032051225960672715098599
+Shooting check (p=2, alpha=1, D): R=1.74840105, err=2.42e-09
+Shooting check (p=2, alpha=1, N): R=3.18828032, err=2.76e-09
+
+=== 2. Finite-[0, L] Dirichlet-wall failure for concave upper bound (p=2, V(x)=x) ===
+  bc=D, L= 0.5: R_L(x)=3.981129, Airy=1.748401, free=4.0, exceeds_Airy=True
+  bc=D, L= 1.0: R_L(x)=3.855786, Airy=1.748401, free=4.0, exceeds_Airy=True
+  bc=D, L= 2.0: R_L(x)=3.152242, Airy=1.748401, free=4.0, exceeds_Airy=True
+  bc=D, L= 5.0: R_L(x)=1.779409, Airy=1.748401, free=4.0, exceeds_Airy=True
+  bc=D, L=15.0: R_L(x)=1.748401, Airy=1.748401, free=4.0, exceeds_Airy=True
+  bc=N, L= 0.5: R_L(x)=8.890386, Airy=3.188280, free=9.0, exceeds_Airy=True
+  bc=N, L= 1.0: R_L(x)=8.211264, Airy=3.188280, free=9.0, exceeds_Airy=True
+  bc=N, L= 2.0: R_L(x)=5.525185, Airy=3.188280, free=9.0, exceeds_Airy=True
+  bc=N, L= 5.0: R_L(x)=3.199817, Airy=3.188280, free=9.0, exceeds_Airy=True
+  bc=N, L=15.0: R_L(x)=3.188280, Airy=3.188280, free=9.0, exceeds_Airy=True
+
+=== 3. 18-Triple Verification: (alpha, p, bc) x 3 concave transforms ===
+  alpha=0.5, p=1.5, bc=D: ref=1.344800 | y^0.6=1.216654, log(1+y)=1.211504, min(y,1.5+0.1y)=1.088702 | OK
+  alpha=0.5, p=1.5, bc=N: ref=1.801678 | y^0.6=1.493166, log(1+y)=1.529532, min(y,1.5+0.1y)=1.493073 | OK
+  alpha=0.5, p=2.0, bc=D: ref=1.391217 | y^0.6=1.237858, log(1+y)=1.233129, min(y,1.5+0.1y)=1.087126 | OK
+  alpha=0.5, p=2.0, bc=N: ref=2.085789 | y^0.6=1.637336, log(1+y)=1.706852, min(y,1.5+0.1y)=1.721475 | OK
+  alpha=0.5, p=2.5, bc=D: ref=1.424308 | y^0.6=1.252561, log(1+y)=1.249707, min(y,1.5+0.1y)=1.091409 | OK
+  alpha=0.5, p=2.5, bc=N: ref=2.341198 | y^0.6=1.757799, log(1+y)=1.865410, min(y,1.5+0.1y)=1.952562 | OK
+  alpha=1.0, p=1.5, bc=D: ref=1.614338 | y^0.6=1.404264, log(1+y)=1.359705, min(y,1.5+0.1y)=1.206605 | OK
+  alpha=1.0, p=1.5, bc=N: ref=2.470117 | y^0.6=1.947596, log(1+y)=1.969705, min(y,1.5+0.1y)=1.789447 | OK
+  alpha=1.0, p=2.0, bc=D: ref=1.748401 | y^0.6=1.465841, log(1+y)=1.404175, min(y,1.5+0.1y)=1.205998 | OK
+  alpha=1.0, p=2.0, bc=N: ref=3.188280 | y^0.6=2.311246, log(1+y)=2.378235, min(y,1.5+0.1y)=2.140702 | OK
+  alpha=1.0, p=2.5, bc=D: ref=1.853090 | y^0.6=1.510506, log(1+y)=1.439723, min(y,1.5+0.1y)=1.203985 | OK
+  alpha=1.0, p=2.5, bc=N: ref=3.939449 | y^0.6=2.649464, log(1+y)=2.791102, min(y,1.5+0.1y)=2.533474 | OK
+  alpha=1.5, p=1.5, bc=D: ref=1.824068 | y^0.6=1.565726, log(1+y)=1.477815, min(y,1.5+0.1y)=1.346899 | OK
+  alpha=1.5, p=1.5, bc=N: ref=2.992297 | y^0.6=2.348677, log(1+y)=2.336165, min(y,1.5+0.1y)=2.125693 | OK
+  alpha=1.5, p=2.0, bc=D: ref=2.062582 | y^0.6=1.680281, log(1+y)=1.542298, min(y,1.5+0.1y)=1.375054 | OK
+  alpha=1.5, p=2.0, bc=N: ref=4.172202 | y^0.6=2.974769, log(1+y)=2.979321, min(y,1.5+0.1y)=2.635829 | OK
+  alpha=1.5, p=2.5, bc=D: ref=2.265649 | y^0.6=1.768104, log(1+y)=1.593957, min(y,1.5+0.1y)=1.392154 | OK
+  alpha=1.5, p=2.5, bc=N: ref=5.552285 | y^0.6=3.612354, log(1+y)=3.683952, min(y,1.5+0.1y)=3.219684 | OK
+
+Verified 54 concave-transformed cases across 18 (alpha, p, bc) triples: ALL PASS=True

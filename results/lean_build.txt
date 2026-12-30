@@ -1,0 +1,34 @@
+852fd2d6b66587b1de49c3c17025a5eaf0106ef10c3cf78043aabcdd1f719214  AxiomsCheck.lean
+9b9f8e790585af77f7ddaad12fc940210804f9d5c7dd9bc3af34683aa1815ab7  Challenge.lean
+d0f5b0869abb83ab422a9acd603f5e0ce78816a7d69a2b087669258c9139a44b  HalfLineConcave.lean
+27005c5ec2db1419642bb6d346558de5a2094aa6f275eb061a7aae8aee540f6b  HalfLineConcave/Basic.lean
+ecfb86aaf9a7ac6f32566d7f3b4a3c7c5ca73078405ea0d08e47854178d97e84  README.md
+40b40df0b8ac489eb8d4fda32902fa90e3fec5270c614c4019409752417c2161  lake-manifest.json
+d22237e20069628748b7af6c36f2892097c5b4bc21264d4457eda939321b4fe1  lakefile.lean
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+=== LAKE BUILD ===
+⚠ [6898/6902] Replayed HalfLineConcave.Basic
+warning: HalfLineConcave/Basic.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HalfLineConcave/Basic.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Set` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HalfLineConcave/Basic.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HalfLineConcave/Basic.lean: imports `Mathlib.Analysis.Convex.Function` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HalfLineConcave/Basic.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HalfLineConcave/Basic.lean: imports `Mathlib.Analysis.Calculus.Deriv.Slope` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HalfLineConcave/Basic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6899/6902] Ran HalfLineConcave.Basic:irArts
+warning: HalfLineConcave/Basic.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HalfLineConcave/Basic.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Set` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HalfLineConcave/Basic.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HalfLineConcave/Basic.lean: imports `Mathlib.Analysis.Convex.Function` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HalfLineConcave/Basic.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HalfLineConcave/Basic.lean: imports `Mathlib.Analysis.Calculus.Deriv.Slope` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HalfLineConcave/Basic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (6902 jobs).
+=== AXIOM AUDIT ===
+'HalfLineConcave.concave_moment_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HalfLineConcave.left_only_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HalfLineConcave.strip_max_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== LEANCHECKER ===
+LEANCHECKER PASS (HalfLineConcave.Basic, exit 0)
+=== CHALLENGE CHECK ===
+ok   lean-challenge-check: 3 theorem(s), 87 lines, sha256=9b9f8e790585af77f7ddaad12fc940210804f9d5c7dd9bc3af34683aa1815ab7

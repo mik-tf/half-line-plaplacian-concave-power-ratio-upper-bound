@@ -1,0 +1,32 @@
+{
+  "title": "Sharp Half-Line p-Laplacian Eigenvalue Ratio Upper Bounds for Concave Power-Transformed Potentials Under Dirichlet and Neumann Conditions",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/half-line-plaplacian-concave-power-ratio-upper-bound",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>Fix alpha &gt; 0, 1 &lt; p &lt; infinity, and h(x) = x^alpha on [0, infinity). Let V(x) = G(h(x)) where G : [0, infinity) -&gt; [0, infinity) is finite, nondecreasing, concave, G(0) = 0, and G(y) -&gt; infinity as y -&gt; infinity. We prove that for the first two eigenvalues of the one-dimensional p-Laplacian on (0, infinity) under either Dirichlet u(0) = 0 or Neumann u'(0) = 0, the ratio lambda_{2,p}(V)/lambda_{1,p}(V) is at most lambda_{2,p}(x^alpha)/lambda_{1,p}(x^alpha), with equality if and only if V(x) = c x^alpha (c &gt; 0). For alpha = 1 and p = 2, the sharp upper bounds are the Airy zero ratios |a_2|/|a_1| and |a'_2|/|a'_1|. Because finite-interval Dirichlet truncation fails in reverse for concave upper bounds, the proof works directly on the half-line via strip maximization, p-angle shooting derivatives, Riccati lobe monotonicity, concave chord moment inequalities, and exponential tail-moment rigidity.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "p-Laplacian",
+    "eigenvalue ratio",
+    "half-line Sturm-Liouville",
+    "concave potential",
+    "Airy zeros",
+    "Dirichlet boundary condition",
+    "Neumann boundary condition"
+  ],
+  "language": "eng"
+}

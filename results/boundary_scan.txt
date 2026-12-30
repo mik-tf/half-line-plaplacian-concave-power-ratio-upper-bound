@@ -1,0 +1,27 @@
+=== Adversarial Boundary-Hypothesis Scan ===
+[jump] G(0+)=0.5, bc=D: R=1.616552 (shift=1.616552) < ref=1.748401
+[jump] G(0+)=0.5, bc=N: R=2.467879 (shift=2.467879) < ref=3.188280
+[jump] G(0+)=2.0, bc=D: R=1.403365 (shift=1.403365) < ref=1.748401
+[jump] G(0+)=2.0, bc=N: R=1.738509 (shift=1.738509) < ref=3.188280
+[jump] G(0+)=5.0, bc=D: R=1.238460 (shift=1.238460) < ref=1.748401
+[jump] G(0+)=5.0, bc=N: R=1.370407 (shift=1.370407) < ref=3.188280
+[dilation] c=0.25, bc=D: R=1.748401, ref=1.748401, diff=6.43e-09
+[dilation] c=0.25, bc=N: R=3.188280, ref=3.188280, diff=7.30e-09
+[dilation] c=1.00, bc=D: R=1.748401, ref=1.748401, diff=0.00e+00
+[dilation] c=1.00, bc=N: R=3.188280, ref=3.188280, diff=0.00e+00
+[dilation] c=4.00, bc=D: R=1.748401, ref=1.748401, diff=4.08e-08
+[dilation] c=4.00, bc=N: R=3.188280, ref=3.188280, diff=4.64e-08
+[extreme p] p=1.2, bc=D: R(sqrt(x))=1.304152 < R(x)=1.510671
+[extreme p] p=1.2, bc=N: R(sqrt(x))=1.607660 < R(x)=2.048750
+[extreme p] p=4.0, bc=D: R(sqrt(x))=1.487286 < R(x)=2.069229
+[extreme p] p=4.0, bc=N: R(sqrt(x))=2.999758 < R(x)=6.350020
+[extreme alpha] alpha=0.25, bc=D: R(log(1+x^a))=1.127678 < R(x^a)=1.198767
+[extreme alpha] alpha=0.25, bc=N: R(log(1+x^a))=1.354868 < R(x^a)=1.527066
+[extreme alpha] alpha=2.50, bc=D: R(log(1+x^a))=1.762614 < R(x^a)=2.564061
+[extreme alpha] alpha=2.50, bc=N: R(log(1+x^a))=3.958639 < R(x^a)=5.678015
+[flanks] bc=D linear: M0=-0.1831, X=-1.6322e-10, crossings=[2.558]
+[flanks] bc=D sqrt:   M0=-0.1534, X=0.5009, Y=-8.6284e-10, crossings=[3.77]
+[flanks] bc=N linear: M0=-0.6737, X=1.6293e-05, crossings=[1.733]
+[flanks] bc=N sqrt:   M0=-0.4913, X=0.7088, Y=3.7997e-04, crossings=[2.25]
+[flanks] bc=D knee:   M0=-0.0886, X=0.9339, Y=-0.0104, crossings=[4.638]
+BOUNDARY SCAN ALL PASS
