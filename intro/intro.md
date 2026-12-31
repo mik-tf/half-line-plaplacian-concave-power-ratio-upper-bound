@@ -2,7 +2,7 @@
 title: "Why curved walls lower the eigenvalue ratio: An introduction to half-line eigenvalue ratios for concave potentials"
 description: "A plain-language introduction to the paper: why bending potential walls downward compresses the ratio between the first two energy levels of a half-line quantum well, and how to prove it without artificial boundaries."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "Why curved walls lower the ratio"
 
 **Keywords.** Half-line eigenvalue ratios; concave potentials; Airy functions; p-Laplacian; Sturm-Liouville comparison.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822310](https://doi.org/10.5281/zenodo.25822310). This text is licensed under CC BY 4.0.*
 
 # The half-line drum and its tones {#sec.tones}
 

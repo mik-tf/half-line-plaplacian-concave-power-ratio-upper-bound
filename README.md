@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25822310](https://doi.org/10.5281/zenodo.25822310))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822310.svg)](https://doi.org/10.5281/zenodo.25822310)
 
 This paper proves the sharp upper bound on the ratio of the first two eigenvalues of the one-dimensional `p`-Laplacian (`1 < p < infinity`) on the half-line `(0, infinity)` for concave power-transformed potentials `V(x) = G(x^alpha)`, under either Dirichlet (`u(0) = 0`) or Neumann (`u'(0) = 0`) left boundary conditions.
 
@@ -44,7 +46,7 @@ The Lean 4 project builds with zero `sorry`, zero custom axioms, and passes `lea
 
 ## Cite as
 
-Michaël Perreault, *Sharp Half-Line p-Laplacian Eigenvalue Ratio Upper Bounds for Concave Power-Transformed Potentials Under Dirichlet and Neumann Conditions*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Sharp Half-Line p-Laplacian Eigenvalue Ratio Upper Bounds for Concave Power-Transformed Potentials Under Dirichlet and Neumann Conditions*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

@@ -2,7 +2,7 @@
 title: "Sharp Half-Line p-Laplacian Eigenvalue Ratio Upper Bounds for Concave Power-Transformed Potentials Under Dirichlet and Neumann Conditions"
 description: "For the half-line p-Laplacian with exponents p strictly above 1 and either Dirichlet u(0) = 0 or Neumann u'(0) = 0 boundary condition, we prove that lambda_{2,p}(G(x^alpha))/lambda_{1,p}(G(x^alpha)) is maximized by x^alpha whenever G is nondecreasing, concave, G(0) = 0, and unbounded, with uniqueness up to scaling."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34L15 (primary); 34B24, 34B40, 35P30 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822310](https://doi.org/10.5281/zenodo.25822310). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -397,7 +397,7 @@ By replacing finite-interval truncations with direct half-line strip maximizatio
 
 # Code and data {#sec.code}
 
-This archive contains the Lean 4 project in `lean/`, the pure-Python verification and figure scripts in `code/`, archived logs and checksums in `results/`, publication figures in `figures/`, and a companion introduction in `intro/`. The code and data are archived at https://github.com/mik-tf/half-line-plaplacian-concave-power-ratio-upper-bound; the archived DOI is added in version 1.0.1.
+This archive contains the Lean 4 project in `lean/`, the pure-Python verification and figure scripts in `code/`, archived logs and checksums in `results/`, publication figures in `figures/`, and a companion introduction in `intro/`. The code and data are archived at https://github.com/mik-tf/half-line-plaplacian-concave-power-ratio-upper-bound (DOI: 10.5281/zenodo.25822310).
 
 # Acknowledgements {#sec.ack .unnumbered}
 
